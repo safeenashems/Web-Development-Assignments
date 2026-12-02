@@ -1,0 +1,76 @@
+html,body{
+    height:100vh;
+    margin:0;padding: 0%;
+    overflow: hidden;
+}
+body{
+    background-color: pink;
+    color:red;
+  font-family:monospace;
+  font-size:22px;
+  padding:40px;
+  text-align:center;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+}
+
+.box{
+  background:white;
+  padding:1vh 1vw;
+  border-radius:15px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+  
+}
+button{
+  padding:10px 20px;
+  margin:10px;
+  font-size:18px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+#yes{
+  background:#ff4d6d;
+  color:white;
+}
+
+#no{
+  background:#444;
+  color:white;
+ 
+}
+
+.heart{
+  font-size:30px;
+   position:absolute;
+  animation:beat 1s infinite;
+  display:inline-block;
+  margin:3px;
+}
+/* 7 different positions */
+
+.h1{ top:15%; left:15%; }
+.h2{ top:25%; left:75%; }
+.h3{ top:40%; left:5%; }
+.h4{ top:65%; left:85%; }
+.h5{ top:15%; left:50%; }
+.h6{ top:80%; left:20%; }
+.h7{ top:85%; left:60%; }
+
+/*.heart{
+  color:red;
+  font-size:40px;
+  animation: beat 1s infinite;
+}*/
+@keyframes beat{
+  0%{transform:scale(1);}
+  33%{transform:scale(1.4);}
+  66%{transform:scale(1.2);}
+  100%{transform:scale(.8);}
+}
+#funText{
+    color: #444;
+}

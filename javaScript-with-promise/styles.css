@@ -1,0 +1,191 @@
+/* Exactly like logo:
+→ #A2C223, #B94D26, #FFD754
+More premium & strong:
+→ #A2C223, #952012, #FFD754
+
+Follow this layout:
+
+Background: #FFFFFF (white)
+Navbar: white + green highlights
+Primary buttons: green #A2C223
+CTA buttons: maroon #B94D26
+Highlights: yellow #FFD754
+Text: dark gray #333333*/
+:root {
+
+  --primary: #A2C223;
+  --secondary: #B94D26;
+  --accent: #FFD754;
+  --tertiary: #ffffff;
+}
+body{
+    padding: 0;margin:0;background-color: var(--primary);
+}
+nav{
+    height :10vh;width:100vw ;
+    justify-content: center;align-items: right;
+   display: flex; position:relative;
+    background-color: var(--tertiary);
+}
+
+nav a{
+    align-items: right;text-decoration: none;
+    color: var(--secondary);font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.navLinks{gap:20px;display: flex;}
+.navLinks a { color: var(--secondary); }
+.navLinks a:hover { color: var(--primary); 
+}
+
+.logoDiv{padding:0;margin:0;
+    position: absolute;left:.5vw;right: 2vw;
+}
+.logoDiv img{
+    width:  15vw;height:10vh;
+    /* display: flex; 
+    justify-content: center;
+    align-items: center;
+    font-size: 10px;
+    font-weight: bold;
+    color: var(--primary);*/
+}
+
+.navLinks{
+    width: 80%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+/* Hamburger button */
+.hamburgerIcon {
+  display: none; /* hidden on desktop */
+  position: absolute;
+  right: 2vw;
+  cursor: pointer;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 25px;font-weight: bold;font-size: large;
+  height: 18px;color: var(--secondary);
+
+  /* .menuIcon{
+display:none;
+font-size:30px;
+color:white;
+cursor:pointer;
+margin-right:20px;
+} */
+}
+
+
+
+
+.container{
+    background-color: var(--primary);
+    display: grid;
+    /* grid-template-columns: repeat(4,1fr);
+    grid-auto-rows: minmax(10rem,auto); */
+
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 10px;
+    padding: 10px;
+    background-color: #f2f2f2;
+   
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.container div{
+     box-shadow: 0 2px 10px rgba(0,0,0,0.5); 
+    padding: 20px;border-radius: 5px;
+}
+.container div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+.container div img {
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+.container div h1 {
+  font-size: 1.2rem;
+  color: var(--secondary);
+  margin: 5px 0;
+  text-align: center;
+}
+
+.card {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.5s ease;
+}
+
+.card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+/*footer starts here*/
+footer{
+    background-color: var(--secondary);
+    color: var(--tertiary);
+}
+.col-md-4{display: flex;align-items: center;
+justify-content: space-around;
+}
+footer ul{
+    gap:20px;display: flex;flex-direction: column;
+    padding:0;margin:0;
+    /* background-color: #FFD754; */
+
+}
+footer ul li{
+    align-items: LEFT;list-style: none;
+}
+.col-md-12{
+    padding-bottom: 1VH;
+}
+.col-md-12{font-size: large;}
+
+/*footer ends*/
+
+@media (max-width: 768px) {
+  
+    .navLinks{
+    display:none;
+    flex-direction:column;
+    position:absolute;
+    top:60px;
+    right:2vw;
+    background:#d5d7d8;
+    width:auto;
+    text-align:center;border-radius: 10px;padding:0 20px;
+    }
+
+    .hamburgerIcon{display: block;}
+
+      .navLinks.show { display: flex; }
+
+         .navLinks a{
+        display:block;
+        margin:10px 0; color: var(--secondary);
+        } 
+         .navLinks a:hover {
+        color: var(--primary);
+    }
+
+       .col-md-4{flex-direction: column;gap:25px;}
+}

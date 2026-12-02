@@ -1,0 +1,30 @@
+body{
+    background-color: rgb(254, 249, 242);
+}
+#Roadmap{
+   
+   /* background-color:rgb(249,250, 251);*/
+    border-bottom: 3px dodgerblue solid;
+}
+ul>li{
+   color: dodgerblue;
+    font-weight: bold;
+    
+}
+
+ul>div{
+    border-left: 1px solid gainsboro;
+    padding: 0px 30px ;
+      /*background-color:rgb(249, 250, 251);*/
+}
+#Month3{
+    color: red;
+}
+p{
+    font-style: oblique;
+   color: gray;
+}
+#hooks{
+    background-color: rgb(221, 231, 235);
+    padding: 7px;
+}

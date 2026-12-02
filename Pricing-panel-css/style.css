@@ -1,0 +1,78 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f6f9;
+    text-align:center;
+}
+
+.title{
+    margin-top:40px;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:40px;
+}
+
+.card{
+    width:260px;
+    padding:25px;
+    border-radius:10px;
+    color:white;
+    box-shadow:0 5px 15px gray;
+    cursor:pointer;
+}
+
+.basic{
+    /* background:linear-gradient(135deg,#36d1dc,#5b86e5); ctrl+/*/
+    /* background:linear-gradient(135deg,#667eea,#764ba2,#6b8cff);
+    background: linear-gradient(135deg,#1e3c72,#2a5298,#4facfe); */
+    background: linear-gradient(135deg,#00c6ff,#1e3c72,#3a7bd5);
+   
+    
+    /* background:linear-gradient(135deg,#396afc,#2948ff,#6a82fb); */
+}
+
+.premium{
+    /* background:linear-gradient(135deg,#ff7e5f,#feb47b); */
+      /* background:linear-gradient(135deg,#ff7e5f,#ff9966,#ffb88c); */
+      background:linear-gradient(135deg,#ff512f,#dd2476,#ff7e5f);
+}
+
+.pro{
+    /* background:linear-gradient(135deg,#7f00ff,#e100ff); */
+        background:linear-gradient(135deg,#11998e,#38ef7d,#5affc9);
+         /* background:linear-gradient(135deg,#1d976c,#93f9b9,#38ef7d); */
+}
+
+.feature{
+    background:white;
+    color:black;
+    margin:10px auto;
+    padding:10px;
+    border-radius:5px;
+    width:85%;
+ 
+}
+.feature:hover{
+ background:#f2f2f2;
+}
+button{
+    margin-top:15px;
+    padding:8px 18px;
+    border:none;
+    border-radius:6px;
+    background:black;
+    color:white;
+    
+}
+
+button:hover{
+    /* background:#333; */
+    cursor:pointer; transform: scale(1.1);
+}
+button:active{
+   
+    background:grey;
+}

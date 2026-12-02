@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To my Dunduuuu</title>
+    <link rel="icon" type="image/png" href="safeena.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+ <div class="heart h1">💖</div>
+<div class="heart h2">💗</div>
+<div class="heart h3">💓</div>
+<div class="heart h4">💘</div>
+<div class="heart h5">💕</div>
+<div class="heart h6">💞</div>
+<div class="heart h7">❤️</div>
+<div class="box">
+
+<h2> Will you be with me my lifetime? </h2>
+
+
+
+<button id="yes" onclick="yesClick()">Yes</button>
+<button id="no" onmouseover="moveButton()">No</button>
+<p id="funText">what do you think???</p>
+</div>
+
+
+
+<script>
+
+const texts = [
+"Are you sure? 🥺",
+"Think again 😄",
+"That hurts 💔",
+"Please don't say no 😭",
+"I'll ask again ❤️",
+"Last chance 😜",
+"You know the right answer 😉"
+];
+
+function yesClick(){
+  //alert("Yay! Congratulations! Our love story continues forever ❤️");
+ window.location.href = "love.html";
+}
+
+function moveButton(){
+  let x=Math.random()*300-150;
+  let y=Math.random()*300-150;
+
+  let btn=document.getElementById("no");
+  btn.style.transform=`translate(${x}px,${y}px)`;
+
+  const randomText = texts[Math.floor(Math.random() * texts.length)];
+  document.getElementById("funText").innerText = randomText;
+}
+
+</script>
+
+
+</body>
+</html>
